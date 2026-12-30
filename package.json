@@ -1,0 +1,21 @@
+{
+  "name": "pi-skill-index",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Keep Pi's skill catalog small while preserving skill commands and selected descriptions.",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension", "agent-skills"],
+  "files": ["index.ts", "skill-index.ts", "README.md", "README.zh-CN.md", "CHANGELOG.md"],
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": { "optional": true }
+  },
+  "scripts": {
+    "test": "npx --yes vitest@5.1.2 run"
+  }
+}
